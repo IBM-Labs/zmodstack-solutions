@@ -22,7 +22,7 @@ function printUsage {
   echo "    --<Add Optional Parm>=* (short '-<AddOPShort>==*') -< Add Optional Parm Description>" >&2
 }
 
-# Define environment variable for ansible call coopy this to solutions-enablement/scenarios/scripts/definitions/.env file
+# Define environment variable for ansible call copy this to solutions-enablement/scenarios/scripts/definitions/.env file
 # export <UPPERCASE_ADD_SCRIPT_NAME>_SCRIPT_DEF="script_name=<ADD_SCRIPT_NAME>.sh script_args=' \
 #    --<Add Required Parm>={{<Add Required Parm>}} \
 #    --<Add Conditional Parm>={{<Add Conditional Parm>}} \

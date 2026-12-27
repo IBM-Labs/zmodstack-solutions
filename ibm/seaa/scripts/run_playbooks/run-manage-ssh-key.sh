@@ -28,7 +28,7 @@
 function printUsage() {
   echo "Usage: $(basename "$0"): "
   echo "  * --ssh_key_definition=* (short '-sshdef=*') variables that define sshkey being managed)"
-  echo "    --extra_vars=* (short '-e=*') used to overide ansible variables in seaa framework"
+  echo "    --extra_vars=* (short '-e=*') used to override ansible variables in seaa framework"
   echo "    --inventory=* (short '-i=*') inventory file to use for playbook run, default (inventory.yaml)"
   echo "    --inventory_loc=* (short '-i_loc=*') directory location of inventory file, default (ansible/playbooks/inventory)"
   echo "    --ansible_verbosity=* (short '-v=*') turn on verbosity for playbook run (0-4), default(0)"

@@ -21,7 +21,7 @@ printUsage() {
   echo "    --lastname=* (short '-ln=*') - last name of person to greet " >&2
 }
 
-# Define environment variable for ansible call coopy this to solutions-enablement/scenarios/scripts/definitions/.env file
+# Define environment variable for ansible call copy this to solutions-enablement/scenarios/scripts/definitions/.env file
 # export GREETINGS_SCRIPT_DEF="script_name=greetings.sh \
 #  script_args='--firstname={{ firstname }} \
 #    --lastname={{ lastname|default('') }}'"

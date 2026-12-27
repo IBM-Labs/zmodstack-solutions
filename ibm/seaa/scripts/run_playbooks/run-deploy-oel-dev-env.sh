@@ -28,7 +28,7 @@
 # **************************************************************************************************#
 # Main function
 function main() {
-    # Install require collections
+    # Install required collections
     ansible-galaxy collection install -r "${SEAA_CONFIG_PATH_TO_SE_ANSIBLE_ARTIFACTS}/collections/requirements.yml"
 
     # Source usage function and parsing command lines

@@ -12,13 +12,13 @@
 #
 # Example to run script:
 #
-# Clone new project 'zstack-se-jane' from 'zstack-se-admin-zach' and replace all occurances of 'ibmuser' with 'zpmjane'
+# Clone new project 'zstack-se-jane' from 'zstack-se-admin-zach' and replace all occurrences of 'ibmuser' with 'zpmjane'
 #   ./clone_project.sh --namespace=zstack-se-admin-zach --to_namespace=zstack-se-jane --find=ibmuser --replace=zpmjane
 #
 # Replace all occurrences of '/Users/ibmuser/.ssh/id_zstack' with '/Users/acrand/.ssh/id_jane'
 #   ./clone_project.sh --namespace=zstack-se-jane --find='/Users/ibmuser/.ssh/id_zstack' --replace='/Users/ibmuser/.ssh/id_jane'
 #
-# Replace all occurances of 'ocphost.server.com' with 'ocphost2.server2.com'
+# Replace all occurrences of 'ocphost.server.com' with 'ocphost2.server2.com'
 #   ./clone_project.sh --namespace=zstack-se-jane --find='ocphost.server.com' --replace='ocphost2.server2.com'
 #
 # **************************************************************************************************#
@@ -90,7 +90,7 @@ function cloneProject() {
 
 
   if test -d "$new_dir"; then
-    echo -e "${red}Directory '$new_dir' already exist!!${reset}"
+    echo -e "${red}Directory '$new_dir' already exists!!${reset}"
   else
     # Create a new directory
     mkdir "$new_dir"

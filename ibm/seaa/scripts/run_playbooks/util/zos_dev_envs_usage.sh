@@ -19,7 +19,7 @@ yellow="\033[0;33m"
 function printUsage {
   echo "Usage: $(basename "$0"): "
   echo "    --tags=* (short '-t=*') tag of I component(s) to deploy/undeploy ('oel-dev' - all components, or specify component(s))"
-  echo "    --extra_vars=* (short '-e=*') used to overide ansible variables in seaa framework, can be a JSON structure or @FILE reference"
+  echo "    --extra_vars=* (short '-e=*') used to override ansible variables in seaa framework, can be a JSON structure or @FILE reference"
   echo "    --override_values=* (short '-ov=*') list of values to override in the provided Ansible SEAA_EXTRA_VARS JSON @FILE reference"
   echo "    --inventory=* (short '-i=*') inventory file to use for playbook run, default (inventory.yaml)"
   echo "    --inventory_loc=* (short '-i_loc=*') directory location of inventory file, default (ansible/playbooks/inventory)"
