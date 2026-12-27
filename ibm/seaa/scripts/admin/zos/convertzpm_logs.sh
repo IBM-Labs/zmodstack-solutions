@@ -7,7 +7,7 @@
 # **************************************************************************************************#
 # Script to convert directory of files to ascii or ebcdic
 # Parms:
-#  1 - direcotry of files to convert
+#  1 - directory of files to convert
 #  2 - convert to ascii or ebcdic
 # Example;
 # ./scripts/convertzpm_logs.sh <path-to-log-on-zosendpoint> ascii
@@ -45,10 +45,10 @@ convertoascii() {
       # Convert from ebcdic to ISO8859-1
       /bin/iconv -f "$filetype" -t ISO8859-1 "$f" > "$tmp_file"
 
-      # Replac file with tmpfile
+      # Replace file with tmpfile
       mv $tmp_file "$f"
       
-      # Changtag to ISO8859-1 
+      # Change tag to ISO8859-1 
       /bin/chtag -t -c ISO8859-1  "$f"
 
       return
@@ -79,13 +79,13 @@ convertoebcdic() {
 
       tmp_file="$$.tmp"  # Create a unique temporary file name
       
-      # COnvert to ebcdic
+      # Convert to ebcdic
       /bin/iconv -f "$filetype" -t IBM-1047 "$f" > "$tmp_file"
       
       # Replace file with tmp file
       mv $tmp_file "$f"
 
-      # Changtag to ebcdic
+      # Change tag to ebcdic
       /bin/chtag -t -c IBM-1047 "$f"
             
       return

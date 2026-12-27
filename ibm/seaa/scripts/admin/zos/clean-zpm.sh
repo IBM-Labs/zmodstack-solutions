@@ -15,7 +15,7 @@ printUsage() {
   echo "Usage: $(basename "$0"): " >&2
   echo "  * --install_dir=* (short '-idir=*') - zpm installation directory to be cleaned" >&2
   echo "    --state_dir=* (short '-sdir=*') - zpm state directory to be cleaned, default 'install_dir'" >&2
-  echo "    --parent_install_dir=* (short '-pdirs=*') - parent directories of one of more zpm install directories to be cleaned" >&2
+  echo "    --parent_install_dir=* (short '-pdirs=*') - parent directories of one or more zpm install directories to be cleaned" >&2
 
 }
 
@@ -124,7 +124,7 @@ clean_installed_products() {
 # Main function to run script
 doclean() {
 
-  # Set install and state directorys to clean
+  # Set install and state directories to clean
   install_dir="${1}"
   state_dir="${2}"
   echo "Setting environment variables for ZPM installation directory ($install_dir) and state directory($state_dir)"

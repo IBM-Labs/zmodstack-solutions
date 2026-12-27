@@ -16,8 +16,8 @@
 # Print usage
 printUsage() {
   echo "Usage: $(basename "$0"): " >&2
-  echo "  * --devnum=* (short '-dn=*') - devnum is a 3-digit or 4-digit hexadecimal device number used when intializing volume" >&2
-  echo "  * --volser=* (short '-v=*') - one-to-six alphanumeric characters long identity of volume being inialized" >&2
+  echo "  * --devnum=* (short '-dn=*') - devnum is a 3-digit or 4-digit hexadecimal device number used when initializing volume" >&2
+  echo "  * --volser=* (short '-v=*') - one-to-six alphanumeric characters long identity of volume being initialized" >&2
 }
 
 # Define environment variable for ansible call

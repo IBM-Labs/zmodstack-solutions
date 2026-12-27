@@ -26,7 +26,7 @@ function printUsage() {
   echo "    --limit=* (short '-lm=*') limit ansible host/groups to target run against"
 }
 
-#Parse Comman Line options
+#Parse Command Line options
 function parseCommandLine() {
     for i in "$@"; do
         case $i in
